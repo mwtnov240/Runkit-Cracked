@@ -1,0 +1,52 @@
+{
+ "id": "local-test-2",
+ "version": "1.0.0",
+ "edition": "free",
+ "tier": "free",
+ "channel": "stable",
+ "tester": false,
+ "user": "cracked",
+ "plan": null,
+ "until": null,
+ "devices": {
+  "used": 1,
+  "max": 3
+ },
+ "check": 1,
+ "heartbeat_state": "blocked",
+ "heartbeat_check": 1,
+ "heartbeat_message": "mock block for no_stop test",
+ "links": {
+  "invite": "https://discord.gg/local",
+  "guild": "local",
+  "buy": "local"
+ },
+ "rkb": "local-test-2.rkb",
+ "size": 1677,
+ "sha256": "e4fd83236975ad5dfddbfed4399711768d22f53648675debd426dfdca0e234fe",
+ "manifest_b64": "eyJidWlsdCI6MTc5NzMxODUwNjMwNiwiZWRpdGlvbiI6ImZyZWUiLCJmaWxlcyI6WyJoZWxsby50eHQiXSwiaWQiOiJsb2NhbC10ZXN0LTIiLCJraW5kIjoicGF5bG9hZCIsImxvYWRlcl9taW4iOiIxLjAuMCIsIm1vZHVsZXMiOlsiYXBwIl0sIm5vdGVzIjpbIkxvY2FsIGNyYWNrIHRlc3QgYnVpbGQgKGZyZWUgZWRpdGlvbiwgZm9yY2VkIHRvIHZpcCkiXSwicHkiOiIzLjE0Iiwic2hhMjU2IjoiZTRmZDgzMjM2OTc1YWQ1ZGZkZGJmZWQ0Mzk5NzExNzY4ZDIyZjUzNjQ4Njc1ZGViZDQyNmRmZGNhMGUyMzRmZSIsInNpemUiOjE2NzcsInYiOjEsInZlcnNpb24iOiIxLjAuMCJ9",
+ "sig_b64": "MWiuXNBFpTBmdvkmTJL0jzmVCtOW9sLmg6LUcZO1q0Xp3JYD1QC/4WHs45/6+OVFMR1EHZcBtxI6hTy0VlpZAQ==",
+ "key_b64": "PmgDAB/niCZmg8zq9vWGheYhDOhT6r50dTBarPCTisQ=",
+ "pubkey_b64": "E3x/LqBdFGls1g2XcgRIfQApc72MypUyh5/ht6T0GMQ=",
+ "manifest": {
+  "v": 1,
+  "kind": "payload",
+  "edition": "free",
+  "id": "local-test-2",
+  "py": "3.14",
+  "loader_min": "1.0.0",
+  "version": "1.0.0",
+  "size": 1677,
+  "sha256": "e4fd83236975ad5dfddbfed4399711768d22f53648675debd426dfdca0e234fe",
+  "modules": [
+   "app"
+  ],
+  "files": [
+   "hello.txt"
+  ],
+  "notes": [
+   "Local crack test build (free edition, forced to vip)"
+  ],
+  "built": 1797318506306
+ }
+}

@@ -1,0 +1,3 @@
+"""Made by tools/build_exe.py: the modules RUNKIT imports, which the exe must carry."""
+
+MODULES = ['PIL', 'PIL.Image', 'PIL.ImageEnhance', 'PIL.ImageFilter', 'PIL.ImageGrab', 'PIL.ImageOps', 'PySide6.QtCore', 'PySide6.QtGui', 'PySide6.QtNetwork', 'PySide6.QtWidgets', 'asyncio', 'collections', 'copy', 'ctypes', 'ctypes.wintypes', 'cv2', 'datetime', 'difflib', 'faulthandler', 'hashlib', 'importlib.util', 'itertools', 'json', 'math', 'numpy', 'os', 'queue', 'random', 're', 'secrets', 'shutil', 'string', 'subprocess', 'sys', 'threading', 'time', 'traceback', 'unicodedata', 'urllib.error', 'urllib.request', 'webbrowser', 'winreg', 'winrt.windows.graphics.imaging', 'winrt.windows.media.ocr', 'winrt.windows.storage.streams']

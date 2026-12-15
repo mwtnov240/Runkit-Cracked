@@ -1,0 +1,20 @@
+{
+  "id": "local-test-2",
+  "version": "1.0.0",
+  "edition": "free",
+  "tier": "free",
+  "channel": "stable",
+  "tester": false,
+  "user": "cracked",
+  "plan": null,
+  "entry": "app",
+  "modules": ["app"],
+  "files": ["hello.txt"],
+  "py": "3.14",
+  "loader_min": "1.0.0",
+  "notes": ["Local crack test build (free edition, forced to vip)"],
+  "check": 1,
+  "heartbeat_state": "blocked",
+  "heartbeat_message": "mock block for no_stop test",
+  "devices": {"used": 1, "max": 3}
+}

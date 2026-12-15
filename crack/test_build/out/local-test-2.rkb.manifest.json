@@ -1,0 +1,21 @@
+{
+ "v": 1,
+ "kind": "payload",
+ "edition": "free",
+ "id": "local-test-2",
+ "py": "3.14",
+ "loader_min": "1.0.0",
+ "version": "1.0.0",
+ "size": 1677,
+ "sha256": "e4fd83236975ad5dfddbfed4399711768d22f53648675debd426dfdca0e234fe",
+ "modules": [
+  "app"
+ ],
+ "files": [
+  "hello.txt"
+ ],
+ "notes": [
+  "Local crack test build (free edition, forced to vip)"
+ ],
+ "built": 1797318506306
+}
